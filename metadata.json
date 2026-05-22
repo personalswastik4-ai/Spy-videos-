@@ -1,0 +1,6 @@
+{
+  "name": "DarkVerse",
+  "description": "Every Scroll Hides A Mystery. Premium dark viral short video platform focused on thriller, crime, cold-case files, and mystery investigations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
